@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="امتحان‌بانک؛ آموزش ریاضی، درس‌نامه، کاربرگ، آزمون و مهارت‌های یادگیری برای پایه‌های اول تا دوازدهم.">
+<meta name="theme-color" content="#0b0b0d">
+<title>امتحان‌بانک | یادگیری هوشمند ریاضی</title>
+<style>
+:root{--bg:#09090b;--panel:#141418;--panel2:#1b1b20;--gold:#e4bd62;--gold2:#f6dfa0;--muted:#aaa6a0;--text:#f7f3e9;--line:#39342a;--green:#9ad5a5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#3a2c13 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+a{color:var(--gold2)}button,select,input{font:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:#0b0b0dee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px max(4vw,16px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:1.35rem;font-weight:900;color:var(--gold)}.brand small{display:block;color:var(--muted);font-size:.7rem;font-weight:400}
+nav{display:flex;gap:7px;flex-wrap:wrap}nav button,.ghost{background:transparent;color:var(--text);border:1px solid var(--line);padding:7px 12px;border-radius:12px}
+nav button:hover,.ghost:hover{border-color:var(--gold);color:var(--gold)}
+main{max-width:1180px;margin:auto;padding:28px 18px 70px}
+.hero{padding:42px 25px;border:1px solid #65502b;border-radius:24px;background:linear-gradient(120deg,#201a10,#131317 65%);display:grid;grid-template-columns:1.5fr .8fr;gap:20px;align-items:center}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.4;margin:0 0 12px}.gold{color:var(--gold)}.muted{color:var(--muted)}.hero p{max-width:700px}
+.hero-stat{border:1px solid var(--line);border-radius:18px;padding:18px;background:#0c0c0eb8;text-align:center}.hero-stat strong{font-size:2rem;color:var(--gold);display:block}
+.section{margin-top:30px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}h2{font-size:1.45rem;margin:0;color:var(--gold2)}h3{margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px}
+.card:hover{border-color:#9a7939}.grade{display:flex;justify-content:space-between;align-items:center;min-height:84px}
+.grade button,.primary{background:linear-gradient(135deg,#f1d58d,#c3973e);color:#17120a;border:0;border-radius:12px;padding:9px 15px;font-weight:800}
+.pill{display:inline-block;border:1px solid #6b542d;border-radius:999px;padding:2px 10px;color:var(--gold2);font-size:.8rem}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+select,input{background:#111115;color:var(--text);border:1px solid var(--line);padding:10px;border-radius:10px;min-width:170px}
+.chapter{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.chapter button{background:transparent;border:1px solid var(--line);color:var(--gold2);border-radius:10px;padding:7px 10px}
+.panel{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:18px;margin-top:16px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}.tabs button{background:#202026;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 12px}.tabs button.active{background:#4b3919;border-color:var(--gold);color:#ffe7ad}
+.question{padding:13px;margin:9px 0;background:#101014;border:1px solid #302d29;border-radius:12px}
+.answer{display:none;color:var(--green);margin-top:8px}.answer.show{display:block}
+footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:var(--muted)}
+.notice{border-right:4px solid var(--gold);background:#201a10;padding:12px 15px;border-radius:9px;color:#e8dfcb}
+ul{padding-right:22px}.hidden{display:none!important}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr}.hero-stat{display:flex;justify-content:space-around;gap:15px}.hero-stat strong{font-size:1.4rem}}
+@media print{header,nav,.controls,.tabs,.no-print,footer{display:none!important}body{background:white;color:#111}.card,.panel,.question{background:white;color:#111;border:1px solid #aaa;break-inside:avoid}.muted{color:#444}}
+</style></head>
+<body>
+<header><div class="brand">امتحان‌بانک <small>یادگیری عمیق، تمرین هوشمند</small></div>
+<nav><button onclick="go('home')">خانه</button><button onclick="go('learning')">مسیرهای یادگیری</button><button onclick="go('advanced')">پیشرفته در تحصیل</button><button onclick="go('about')">درباره</button><button onclick="go(&quot;googleGuide&quot;)">ثبت در گوگل</button></nav></header>
+<main>
+<section id="home">
+<div class="hero"><div><span class="pill">نسخه آغازین قابل استفاده</span><h1>با تمرین درست، <span class="gold">ریاضی را عمیق یاد بگیر.</span></h1>
+<p>درس‌نامه، تمرین مرحله‌ای، کاربرگ، آزمون و مهارت‌های مطالعه؛ از پایه اول تا دوازدهم.</p>
+<div class="controls"><button class="primary" onclick="go('learning')">شروع یادگیری</button><button class="ghost" onclick="go('advanced')">مهارت‌های مطالعه</button></div></div>
+<div class="hero-stat"><div><strong>۱۲</strong><span>پایه تحصیلی</span></div><div><strong>۳</strong><span>رشته دبیرستان</span></div><div><strong>۱۰×۱۰</strong><span>کاربرگ هر مبحث*</span></div></div></div>
+<div class="section"><div class="section-head"><h2>از کجا شروع کنیم؟</h2><span class="muted">سه گام ساده</span></div>
+<div class="grid"><div class="card"><span class="pill">۱</span><h3>پایه یا رشته را انتخاب کن</h3><p class="muted">پایه‌های اول تا نهم و رشته‌های دبیرستان.</p></div><div class="card"><span class="pill">۲</span><h3>مبحث را یاد بگیر</h3><p class="muted">درس‌نامه، تعریف‌ها، مثال حل‌شده و نکته‌ها.</p></div><div class="card"><span class="pill">۳</span><h3>تمرین و ارزیابی</h3><p class="muted">کاربرگ‌های تمرینی و آزمون با پاسخ تشریحی.</p></div></div>
+<p class="notice">* در این بسته، ساختار تولید و نمایش ۱۰ کاربرگ ۱۰سؤالی برای هر مبحث پیاده‌سازی شده است. فهرست رسمی فصل‌های کتاب‌های سال ۱۴۰۵–۱۴۰۶ باید با نسخه نهایی کتاب‌های منتشرشده تطبیق داده شود؛ عنوان‌های نمونه این نسخه، جایگزین فهرست رسمی نیستند.</p></div>
+</section>
+<section id="learning" class="hidden">
+<div class="section-head"><h2>انتخاب پایه و مبحث</h2><span class="muted">پایه‌های ۱ تا ۱۲</span></div>
+<div class="controls"><label>پایه <select id="grade" onchange="gradeChanged()"></select></label><label id="trackWrap" class="hidden">رشته <select id="track" onchange="renderChapters()"><option value="math">ریاضی‌فیزیک</option><option value="science">علوم تجربی</option><option value="human">علوم انسانی</option></select></label><label>جست‌وجو <input id="search" placeholder="نام مبحث..." oninput="renderChapters()"></label></div>
+<div id="chapters" class="grid"></div><div id="workArea"></div>
+</section>
+<section id="advanced" class="hidden">
+<h2>پیشرفته در تحصیل</h2><p class="muted">مهارت‌هایی برای بهتر یادگرفتن؛ بدون کارنامه و نمره‌دهی مدرسه‌ای.</p>
+<div class="grid">
+<div class="card"><h3>برنامه‌ریزی واقع‌بینانه</h3><ul><li>هدف کوچک و روشن برای هر جلسه تعیین کن.</li><li>مطالعه را به بازه‌های کوتاه تقسیم کن.</li><li>بین درس‌ها استراحت کوتاه داشته باش.</li></ul></div>
+<div class="card"><h3>یادآوری فعال</h3><ul><li>بعد از خواندن، کتاب را ببند و نکته‌ها را از حافظه بگو.</li><li>به‌جای دوباره‌خوانی صرف، سؤال حل کن.</li><li>اشتباه‌ها را در دفترچه‌ای ثبت کن.</li></ul></div>
+<div class="card"><h3>مرور فاصله‌دار</h3><ul><li>همان روز یک مرور کوتاه انجام بده.</li><li>یک روز بعد و چند روز بعد دوباره تمرین کن.</li><li>سؤال‌های دشوار را در مرورهای بعدی تکرار کن.</li></ul></div>
+<div class="card"><h3>حل مسئله</h3><ul><li>داده‌ها و خواسته سؤال را جدا کن.</li><li>راه‌حل را مرحله‌به‌مرحله بنویس.</li><li>در پایان پاسخ را بررسی کن.</li></ul></div>
+<div class="card"><h3>آمادگی آزمون</h3><ul><li>اول سؤال‌های ساده‌تر را پاسخ بده.</li><li>زمان را بین سؤال‌ها تقسیم کن.</li><li>در پایان، محاسبات و واحدها را بازبینی کن.</li></ul></div>
+<div class="card"><h3>تمرکز و محیط مطالعه</h3><ul><li>میز را از وسایل غیرضروری خلوت کن.</li><li>اعلان‌های مزاحم را خاموش کن.</li><li>یک هدف مشخص برای هر نوبت داشته باش.</li></ul></div>
+</div></section>
+<section id="googleGuide" class="hidden"><h2>راهنمای معرفی سایت به گوگل</h2>
+<p class="muted">این کار پس از انتشار سایت انجام می‌شود. ثبت در Search Console رایگان است؛ اما نمایش در نتایج و رتبه گرفتن تضمینی یا فوری نیست.</p>
+<div class="panel"><ol>
+<li><b>سایت را منتشر کن.</b> باید یک نشانی عمومی داشته باشی و صفحه در اینترنت باز شود.</li>
+<li><b>وارد Google Search Console شو.</b> با حساب گوگل وارد شو و Add property را انتخاب کن. <a href="https://search.google.com/search-console/" target="_blank" rel="noopener">باز کردن Search Console</a></li>
+<li><b>نوع نشانی را انتخاب کن.</b> برای شروع، URL-prefix معمولاً ساده‌تر است؛ نشانی کامل سایت را با https وارد کن.</li>
+<li><b>مالکیت را تأیید کن.</b> گوگل روش‌های موجود را نشان می‌دهد. می‌توانی meta tag اختصاصی را در بخش head صفحه اصلی قرار دهی یا فایل HTML تأیید گوگل را در محل اعلام‌شده بارگذاری کنی؛ سپس Verify را بزن.</li>
+<li><b>نقشه سایت را ارسال کن.</b> پس از انتشار و تأیید مالکیت، نشانی sitemap.xml را در بخش Sitemaps وارد کن.</li>
+<li><b>صفحات مهم را بررسی کن.</b> از URL Inspection برای بررسی صفحه اصلی و صفحات مهم استفاده کن و خطاها را اصلاح کن.</li>
+</ol>
+<p class="notice">تا وقتی سایت روی اینترنت منتشر نشده و نشانی عمومی ندارد، نمی‌توان مالکیت آن را در گوگل تأیید کرد. برای این کار باید به فایل‌ها یا تنظیمات میزبان سایت دسترسی داشته باشی.</p>
+<p>راهنمای رسمی: <a href="https://support.google.com/webmasters/answer/10267942" target="_blank" rel="noopener">شروع کار</a> · <a href="https://support.google.com/webmasters/answer/9008080" target="_blank" rel="noopener">تأیید مالکیت</a> · <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">نقشه سایت</a></p>
+</div></section><section id="about" class="hidden"><h2>درباره امتحان‌بانک</h2><div class="panel"><p>امتحان‌بانک یک پروژه آموزشی مستقل برای یادگیری و تمرین ریاضی است؛ سامانه مدیریت مدرسه نیست و کارنامه یا نمرات رسمی تولید نمی‌کند.</p><p><b>طراح و بنیان‌گذار: علی اصغر طاهری</b></p><p class="muted">این نسخه یک وب‌سایت ایستا و قابل انتشار است. برای حساب کاربری واقعی، ذخیره‌سازی ابری، پنل مدیریت محتوا و همگام‌سازی پیشرفت کاربران، به سرور و پایگاه داده امن نیاز است.</p></div></section>
+</main><footer>امتحان‌بانک · طراح و بنیان‌گذار: علی اصغر طاهری · نسخه آغازین ۱۴۰۵–۱۴۰۶</footer>
+<script>
+const catalog={
+1:["آشنایی با عددها","شمارش و الگوها","جمع و تفریق","شکل‌های هندسی","اندازه‌گیری"],
+2:["عددها و ارزش مکانی","جمع و تفریق","ضرب و دسته‌بندی","کسرهای ساده","هندسه و اندازه‌گیری"],
+3:["الگوها و عددها","جمع و تفریق","ضرب و تقسیم","کسر","محیط و مساحت مقدماتی","آمار و احتمال مقدماتی"],
+4:["اعداد و الگوها","کسرها","ضرب و تقسیم","اندازه‌گیری","هندسه","آمار و احتمال"],
+5:["عددنویسی و الگوها","کسرها","نسبت و تناسب مقدماتی","تقریب","اندازه‌گیری","هندسه و آمار"],
+6:["عدد و الگوهای عددی","کسر","عددهای اعشاری","تقریب و اندازه‌گیری","هندسه و مختصات","تناسب و درصد","آمار و احتمال"],
+7:["راهبردهای حل مسئله","عددهای صحیح","جبر و معادله","هندسه و استدلال","شمارنده‌ها و اعداد اول","سطح و حجم","توان و جذر","بردار و مختصات","آمار و احتمال"],
+8:["عددهای صحیح و گویا","عددهای اول","چندضلعی‌ها","جبر و معادله","بردار و مختصات","مثلث","توان و جذر","آمار و احتمال","دایره"],
+9:["مجموعه‌ها","عددهای حقیقی","استدلال و اثبات در هندسه","توان و ریشه","عبارت‌های جبری","خط و معادله‌های خطی","عبارت‌های گویا","حجم و مساحت"],
+10:["مجموعه، الگو و دنباله","مثلثات","توان‌های گویا و عبارت‌های جبری","معادله‌ها و نامعادله‌ها","تابع","شمارش بدون شمردن","آمار و احتمال"],
+11:["هندسه تحلیلی","تابع","مثلثات","حد و پیوستگی","نمایی و لگاریتم","آمار و احتمال"],
+12:["تابع","مثلثات","حدهای نامتناهی","مشتق","کاربرد مشتق","احتمال"]
+};
+const tracks={math:["مجموعه، الگو و دنباله","مثلثات","توان‌های گویا و عبارت‌های جبری","معادله‌ها و نامعادله‌ها","تابع","شمارش","آمار و احتمال","هندسه تحلیلی","حد و مشتق"],science:["تابع","مثلثات","حد و پیوستگی","مشتق و کاربردها","شمارش و احتمال","آمار","هندسه"],human:["ریاضی و آمار ۱","معادله و تابع","آمار توصیفی","ریاضی و آمار ۲","تابع و کاربردها","آمار و احتمال","ریاضی و آمار ۳"]};
+const topics=[
+{key:"num",match:/عدد|شمارش|مجموعه|الگو|تقریب|صحیح|گویا|حقیقی|اعشاری/,title:"عدد و محاسبات",lesson:"برای حل مسائل عددی، ابتدا نوع عدد و عملیات مناسب را تشخیص بده. در جمع و تفریق، ارزش مکانی را رعایت کن؛ در ضرب و تقسیم، تخمین پاسخ به کنترل خطا کمک می‌کند.",formula:"ترتیب عملیات: پرانتز، توان و ریشه، ضرب و تقسیم، جمع و تفریق.",examples:["۲۴ + ۱۸ = ۴۲","۷ × ۸ = ۵۶","۳/۴ + ۱/۴ = ۱"]},
+{key:"frac",match:/کسر|نسبت|تناسب|درصد/,title:"کسر، نسبت و درصد",lesson:"کسر بخشی از یک کل را نشان می‌دهد. برای جمع کسرها ابتدا مخرج مشترک پیدا کن. درصد یعنی تعداد از هر صد.",formula:"a/b + c/b = (a+c)/b  |  درصد = (جزء ÷ کل) × ۱۰۰",examples:["۱/۵ + ۲/۵ = ۳/۵","۲۵٪ از ۸۰ برابر ۲۰ است"]},
+{key:"alg",match:/جبر|معادله|عبارت|تابع|دنباله|توان|ریشه|نمایی|لگاریتم|مشتق|حد/,title:"جبر و رابطه‌ها",lesson:"در عبارت جبری، حروف نماینده عددهای نامعلوم یا متغیر هستند. در معادله، با انجام عملیات یکسان روی دو طرف، مقدار مجهول را پیدا می‌کنیم.",formula:"اگر x + a = b، آنگاه x = b − a. برای بررسی، جواب را در معادله جای‌گذاری کن.",examples:["x + ۷ = ۱۲  ⟹  x = ۵","۳x = ۱۸  ⟹  x = ۶"]},
+{key:"geo",match:/هندسه|مثلث|دایره|چندضلعی|محیط|مساحت|حجم|مختصات|بردار|مثلثات|خط|زاویه/,title:"هندسه و اندازه‌گیری",lesson:"در مسائل هندسه، شکل را رسم و داده‌ها را روی آن مشخص کن. فرمول مناسب را انتخاب کن و واحد پاسخ را بنویس.",formula:"مساحت مستطیل = طول × عرض؛ محیط مستطیل = ۲ × (طول + عرض)؛ مجموع زاویه‌های مثلث = ۱۸۰°.",examples:["مستطیل ۵ در ۳: مساحت = ۱۵","مثلث با زاویه‌های ۵۰ و ۶۰: زاویه سوم = ۷۰ درجه"]},
+{key:"stats",match:/آمار|احتمال|شمارش/,title:"آمار و احتمال",lesson:"داده‌ها را مرتب کن و سپس شاخص مناسب را به‌دست آور. میانگین از تقسیم مجموع داده‌ها بر تعداد آن‌ها به‌دست می‌آید.",formula:"میانگین = مجموع داده‌ها ÷ تعداد داده‌ها؛ احتمال = حالت‌های مطلوب ÷ همه حالت‌های هم‌شانس.",examples:["میانگین ۲، ۴، ۶ برابر ۴ است","در پرتاب سکه سالم، احتمال شیر ۱/۲ است"]}
+];
+let selectedTopic=null,selectedChapter="";
+function go(id){document.querySelectorAll('main>section').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo(0,0)}
+const grade=document.getElementById('grade');for(let i=1;i<=12;i++){let o=document.createElement('option');o.value=i;o.textContent='پایه '+['اول','دوم','سوم','چهارم','پنجم','ششم','هفتم','هشتم','نهم','دهم','یازدهم','دوازدهم'][i-1];grade.append(o)}
+function gradeChanged(){document.getElementById('trackWrap').classList.toggle('hidden',+grade.value<10);renderChapters()}
+function renderChapters(){let g=+grade.value,arr=g<10?catalog[g]:tracks[document.getElementById('track').value];let q=document.getElementById('search').value.trim();let el=document.getElementById('chapters');el.innerHTML='';arr.filter(x=>x.includes(q)).forEach((name,i)=>{let d=document.createElement('div');d.className='card chapter';d.innerHTML='<div><span class="pill">مبحث '+(i+1)+'</span><h3>'+name+'</h3><small class="muted">درس‌نامه و ۱۰ کاربرگ تمرینی</small></div><button>باز کردن ←</button>';d.querySelector('button').onclick=()=>openChapter(name);el.append(d)});document.getElementById('workArea').innerHTML=''}
+function topicFor(name){return topics.find(t=>t.match.test(name))||topics[0]}
+function openChapter(name){selectedChapter=name;selectedTopic=topicFor(name);let box=document.getElementById('workArea');box.innerHTML=`<div class="panel"><div class="section-head"><div><span class="pill">درس‌نامه مبحث</span><h2>${name}</h2></div><button class="ghost no-print" onclick="window.print()">چاپ / ذخیره PDF</button></div><h3>توضیح مفهومی</h3><p>${selectedTopic.lesson}</p><h3>فرمول و نکته کلیدی</h3><p class="notice">${selectedTopic.formula}</p><h3>مثال‌های حل‌شده</h3><ul>${selectedTopic.examples.map(x=>'<li>'+x+'</li>').join('')}</ul><div class="tabs no-print"><button class="active" onclick="showWorks(this)">کاربرگ‌ها</button><button onclick="showQuiz(this)">آزمون سریع</button></div><div id="workContent"></div></div>`;showWorks(document.querySelector('#workArea .tabs button'))}
+function showWorks(btn){document.querySelectorAll('#workArea .tabs button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');let c=document.getElementById('workContent');c.innerHTML='<p class="muted">یکی از ۱۰ کاربرگ را انتخاب کن؛ هر کاربرگ ۱۰ پرسش تمرینی دارد.</p><div class="grid">'+Array.from({length:10},(_,i)=>`<div class="card"><b>کاربرگ ${i+1}</b><p class="muted">۱۰ سؤال با پاسخ تشریحی</p><button class="primary" onclick="makeSheet(${i+1})">شروع کاربرگ</button></div>`).join('')+'</div><div id="sheet"></div>'}
+function showQuiz(btn){document.querySelectorAll('#workArea .tabs button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');makeSheet(1,true)}
+function rand(n){return Math.floor(Math.random()*n)+1}
+function makeSheet(n,quiz=false){let arr=[];for(let i=0;i<10;i++){let a=rand(30)+n,b=rand(20)+i,question,answer;
+if(selectedTopic.key==='frac'){let d=[2,3,4,5,6,8,10][rand(7)-1],x=rand(d-1),y=rand(d-1);question=`${x}/${d} + ${y}/${d} را ساده کن.`;let s=x+y,gcd=(a,b)=>b?gcd(b,a%b):a,g=gcd(s,d);answer=`${s}/${d} = ${s/g}/${d/g}`;}
+else if(selectedTopic.key==='alg'){let x=rand(12),k=rand(8)+1,c=k*x;question=`معادله ${k}x = ${c} را حل کن.`;answer=`دو طرف را بر ${k} تقسیم می‌کنیم؛ پس x = ${x}.`;}
+else if(selectedTopic.key==='geo'){let l=rand(12)+2,w=rand(9)+1;question=`مساحت مستطیلی با طول ${l} و عرض ${w} را پیدا کن.`;answer=`مساحت = طول × عرض = ${l} × ${w} = ${l*w} واحد مربع.`;}
+else if(selectedTopic.key==='stats'){let x=rand(10),y=rand(10),z=rand(10);question=`میانگین عددهای ${x}، ${y} و ${z} را بیاب.`;answer=`(${x}+${y}+${z}) ÷ ۳ = ${((x+y+z)/3).toLocaleString('fa-IR')}.`;}
+else{question=`حاصل ${a} + ${b} × ۲ را با رعایت ترتیب عملیات پیدا کن.`;answer=`ابتدا ضرب: ${b} × ۲ = ${b*2}؛ سپس جمع: ${a} + ${b*2} = ${a+b*2}.`;}
+arr.push({question,answer});}
+let sheet=document.getElementById('sheet');sheet.innerHTML=`<div class="panel"><div class="section-head"><h3>${quiz?'آزمون سریع':'کاربرگ شماره '+n}</h3><button class="ghost no-print" onclick="window.print()">چاپ / ذخیره PDF</button></div>${arr.map((x,i)=>`<div class="question"><b>سؤال ${i+1}.</b> ${x.question}<div class="answer" id="ans${i}">پاسخ تشریحی: ${x.answer}</div><button class="ghost no-print" onclick="document.getElementById('ans${i}').classList.toggle('show')">نمایش پاسخ</button></div>`).join('')}<p class="muted">پاسخ‌ها را ابتدا خودت حل کن و سپس برای بررسی باز کن.</p></div>`}
+gradeChanged();
+</script></body></html>
